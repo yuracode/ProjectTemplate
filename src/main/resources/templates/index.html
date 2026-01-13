@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8" />
+    <title>トップページ</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 2rem; }
+        button { padding: 0.5rem 1rem; background: #dc3545; color: white; border: none; border-radius: 4px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h1>ようこそ、<span th:text="${username}">user</span>さん</h1>
+    <p>DBを使ってログイン中です</p>
+    <form th:action="@{/logout}" method="post">
+        <button type="submit">ログアウト</button>
+    </form>
+</body>
+</html>
